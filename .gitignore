@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# C# / .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+
+# Environment variables
+.env
+
+# Operating system
+.DS_Store
+Thumbs.db
