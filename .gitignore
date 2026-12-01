@@ -19,3 +19,9 @@ TestResults/
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Java
+*.class
+*.jar
+out/
+target/
